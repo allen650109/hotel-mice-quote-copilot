@@ -1,0 +1,6 @@
+room_type_id,room_type_name,weekday_rate,weekend_rate,daily_quota
+RM01,精緻雙人房,3800,4800,60
+RM02,豪華雙床房,4600,5800,50
+RM03,行政三人房,5600,6800,30
+RM04,尊榮家庭房,6800,8200,20
+RM05,主管套房,9800,11800,10
